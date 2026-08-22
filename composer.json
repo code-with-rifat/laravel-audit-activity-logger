@@ -1,0 +1,41 @@
+﻿{
+    "require":  {
+                    "php":  "\u003e=8.2",
+                    "psr/container":  "^2.0",
+                    "psr/log":  "^3.0"
+                },
+    "description":  "Automatic tracking and recording of model changes, user IP, user agent, and system events with diff visualization.",
+    "type":  "project",
+    "keywords":  [
+                     "laravel",
+                     "audit-trail",
+                     "activity-log",
+                     "security",
+                     "compliance",
+                     "middleware"
+                 ],
+    "autoload":  {
+                     "psr-4":  {
+                                   "App\\\\":  "src/"
+                               }
+                 },
+    "prefer-stable":  true,
+    "name":  "code-with-rifat/laravel-audit-activity-logger",
+    "authors":  [
+                    {
+                        "email":  "hriazul45@gmail.com",
+                        "name":  "Riazul Islam Rifat",
+                        "homepage":  "https://github.com/code-with-rifat"
+                    }
+                ],
+    "autoload-dev":  {
+                         "psr-4":  {
+                                       "Tests\\\\":  "tests/"
+                                   }
+                     },
+    "require-dev":  {
+                        "phpunit/phpunit":  "^10.0"
+                    },
+    "license":  "MIT",
+    "minimum-stability":  "stable"
+}
